@@ -103,22 +103,37 @@
   .hamburger { 
     display: none; 
     flex-direction: column; 
-    gap: 5px; 
+    gap: 6px; 
     cursor: pointer; 
-    padding: 10px;
-    background: transparent;
+    padding: 8px;
+    background: var(--charcoal);
     border: none;
     z-index: 1001;
     position: relative;
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .hamburger:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,71,255,0.3);
+  }
+  .hamburger:active {
+    transform: translateY(0);
   }
   .hamburger span { 
     display: block; 
-    width: 24px; 
-    height: 2px; 
-    background: var(--charcoal); 
+    width: 28px; 
+    height: 3px; 
+    background: var(--paper); 
     transition: all 0.3s;
-    border-radius: 1px;
+    border-radius: 2px;
     transform-origin: center;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.1);
   }
   .hamburger.active span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
